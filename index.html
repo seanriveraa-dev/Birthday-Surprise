@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="birthday-theme">
+
+  <!-- PAGE 1 -->
+  <section id="page1" class="page active">
+    <div class="container">
+      <img src="cath.jpg" alt="Birthday Person">
+      <h1>Happy 21st Birthday, Ma'am Cath!</h1>
+      <p>Press the play button for a song!</p>
+      <p>Click next for a surprise -</p>
+      <button onclick="nextPage()">Next ➜</button>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section id="page2" class="page">
+    <div class="container card" onclick="newMessage()">
+      <h1>💌 Birthday Messages:</h1>
+      <p id="message">Click the card 💖</p>
+      <button onclick="prevPage(event)">⬅ Back</button>
+    </div>
+  </section>
+
+  <!-- MUSIC -->
+  <audio id="birthdaySong">
+    <source src="Never Grow Up.mp3" type="audio/mpeg">
+    <source src="data:audio/mpeg;base64,SuLmLuLuLuLuSuLu" type="audio/mpeg"> <!-- Silent fallback -->
+  </audio>
+  <button class="music-btn">🎵 Music</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
